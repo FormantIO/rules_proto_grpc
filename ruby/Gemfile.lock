@@ -2,9 +2,9 @@ GEM
   remote: https://rubygems.org/
   specs:
     google-protobuf (3.21.9)
-    googleapis-common-protos-types (1.4.0)
-      google-protobuf (~> 3.14)
-    grpc (1.50.0)
+    googleapis-common-protos-types (1.20.0)
+      google-protobuf (>= 3.18, < 5.a)
+    grpc (1.53.2)
       google-protobuf (~> 3.21)
       googleapis-common-protos-types (~> 1.0)
     multi_json (1.15.0)
@@ -14,5 +14,5 @@ PLATFORMS
 
 DEPENDENCIES
   google-protobuf (= 3.21.9)
-  grpc (= 1.50.0)
+  grpc (= 1.53.2)
   multi_json (= 1.15.0)
